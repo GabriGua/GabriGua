@@ -49,7 +49,7 @@ Welcome to my GitHub profile! I'm a passionate developer and creator, focused on
 ### ✨ Fun Facts
 
 - I’m working on a video series explaining every Unity GameObject component.
-- I’m taking part in **High Seas**, an event made by **Hack Club**.
+- I’m taking part in **Summer Of Making**, an event made by **Hack Club**.
 - I created a game for a console, which earned me the console as a reward! Check it out here: [https://sprig.hackclub.com/](https://sprig.hackclub.com/) and my game: [https://sprig.hackclub.com/gallery/Defend-Your-House](https://sprig.hackclub.com/gallery/Defend-Your-House).
 
 ---
