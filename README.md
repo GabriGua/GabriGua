@@ -13,7 +13,7 @@ Local password manager. The key is derived from the master password with Argon2i
 `Python` `cryptography` `argon2-cffi`
 
 ### [ThreeBodies](https://github.com/GabriGua/ThreeBodies) · [try it](https://gabrigua.github.io/ThreeBodies/)
-Interactive simulation of the three-body problem, with Newtonian gravity, preset orbits and runs you can save and reload.
+Interactive simulation of the three-body problem, with Newtonian gravity, preset orbits and runs you can save and reload. My first two attempts at an automatic zoom failed, so I balanced the system's momentum to stop it drifting off screen, then added a simpler zoom for saved orbits, based on the farthest planet.
 `JavaScript` `p5.js`
 
 ![ThreeBodies demo](https://raw.githubusercontent.com/GabriGua/ThreeBodies/HEAD/Assets/demo.gif)
@@ -25,9 +25,11 @@ Interactive simulation of the three-body problem, with Newtonian gravity, preset
 
 ## How I use AI
 
-AI is now part of how I code. I use it, mainly Claude, to write code, find bugs and learn new concepts, and I also build my own Claude skills to automate repetitive work.
+AI is part of how I code today, mainly Claude. I decide what to build and how, let it handle much of the writing, then read, test and correct the result.
 
-My earlier projects were different: I wrote PWault and ThreeBodies myself, with AI as a tutor and debugging aid. Their READMEs explain where it helped.
+I also build my own Claude skills. One finds local businesses without a website: scripts collect and score the data, and AI is used only where judgment is needed.
+
+PWault and ThreeBodies came before that. I wrote them myself, with AI as a tutor and debugging aid, and their READMEs explain where it helped.
 
 ## Tech
 
