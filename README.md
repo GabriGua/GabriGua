@@ -1,59 +1,45 @@
-### Hi there! 👋
+# Hi, I'm Gabriele Guastella 👋
 
-Welcome to my GitHub profile! I'm a passionate developer and creator, focused on building engaging video games, intuitive apps, and useful tools. Here's a bit about me:
+I'm a Computer Engineering student in Catania, Italy. I've been building and shipping software since 2023: web apps, Python tools and games. I'm most interested in **web development, applied AI and cybersecurity**.
 
----
+## Featured projects
 
-### 🚀 About Me
+### [Panimator](https://github.com/GabriGua/Panimator) · [try it](https://gabrigua.github.io/Panimator/)
+Pixel art animation editor that runs in the browser, with layers, a timeline, onion skin and export to GIF, PNG and sprite sheet.
+`JavaScript` `Canvas` `HTML/CSS`
 
-- **⚛ Game Developer**: I specialize in creating games using **Unity**, with a keen interest in artificial intelligence and player experience.
-  - Recent project: **Spong** (v1.1.0) – available on Android, featuring a thrilling PvP mode.
-- **📺 YouTuber**: I run a YouTube channel dedicated to game development tutorials and Unity tips, helping developers improve their skills and attract newcomers to the field.
-  - Current Goal: Reach **1,000 subscribers** and grow a vibrant game development community.
-- **🤖 Tech Enthusiast**: I explore AI solutions that mimic human-like teaching and strive to implement privacy-focused digital solutions.
+### [PWault](https://github.com/GabriGua/PWault)
+Local password manager. The key is derived from the master password with Argon2id and the vault is encrypted with AES-GCM. The command-line version works; the graphical interface is in progress.
+`Python` `cryptography` `argon2-cffi`
 
----
+### [ThreeBodies](https://github.com/GabriGua/ThreeBodies) · [try it](https://gabrigua.github.io/ThreeBodies/)
+Interactive simulation of the three-body problem, with Newtonian gravity, preset orbits and runs you can save and reload.
+`JavaScript` `p5.js`
 
-### 🎮 My Games
+![ThreeBodies demo](https://raw.githubusercontent.com/GabriGua/ThreeBodies/HEAD/Assets/demo.gif)
 
-- **Spong**
-  - Version: **1.1.0**
-  - Platforms: Android
-  - Features: PvP mode, casual yet competitive gameplay.
-- Participated in **Brackeys Game Jam**, where I created games under tight deadlines and fostered creativity.
-- **Puppetgeist**: A game made for the game jam above. It needs many improvements, but it was my first game jam!
+## Currently building
 
----
+**Tavolio**: a management app for restaurants, with bookings and a table map. Built with a friend.
+`Next.js` `Supabase`
 
-### 🔧 Skills & Tools
+## How I use AI
 
-- **Languages**: C#, Javascript, C++
+AI is now part of how I code. I use it, mainly Claude, to write code, find bugs and learn new concepts, and I also build my own Claude skills to automate repetitive work.
 
-- **Game Engines**: Unity
+My earlier projects were different: I wrote PWault and ThreeBodies myself, with AI as a tutor and debugging aid. Their READMEs explain where it helped.
 
-- **Tools**: Visual Studio Code, Git, Blender (for 3D assets), Visual Studio, Aseprite
+## Tech
 
-- **Specialties**: Game design, physics systems in Unity.
+- **Languages:** JavaScript, Python, C#, HTML/CSS, some C++
+- **Web:** Next.js, Supabase, p5.js
+- **Tools:** Git, VS Code, Unity, Blender, Aseprite
+- **Learning now:** cybersecurity on TryHackMe
 
-- **Currently learning:** AI and machine learning.
+## Games
 
----
+- [Spong](https://sgabbsdev.itch.io/spong): arcade game for Windows and Android, with a two-player mode
+- [Feathered Fury](https://github.com/GabriGua/Feathered-Fury): 2D wave shooter made in January 2025
+- [Defend Your House](https://sprig.hackclub.com/gallery/Defend-Your-House): JavaScript game that earned me a Sprig console
 
-### 🌐 My YouTube Channel and itch.io
-
-- **YouTube**: [https://www.youtube.com/@SgabbsDev](https://www.youtube.com/@SgabbsDev)
-- **itch.io**: [https://sg4bb0dev.itch.io/](https://sg4bb0dev.itch.io/)
-
----
-
-### ✨ Fun Facts
-
-- I’m working on a video series explaining every Unity GameObject component.
-- I’m taking part in **Summer Of Making**, an event made by **Hack Club**.
-- I created a game for a console, which earned me the console as a reward! Check it out here: [https://sprig.hackclub.com/](https://sprig.hackclub.com/) and my game: [https://sprig.hackclub.com/gallery/Defend-Your-House](https://sprig.hackclub.com/gallery/Defend-Your-House).
-
----
-
-Thank you for visiting my profile! Feel free to explore my repositories and reach out if you’d like to collaborate or just chat about tech, games, or app development. 📚🚀
-
-
+More on [itch.io](https://sgabbsdev.itch.io/) and [YouTube](https://www.youtube.com/@SgabbsDev), where I talk about game development.
